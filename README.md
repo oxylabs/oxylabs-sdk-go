@@ -33,7 +33,9 @@ If you need to install or update go you can do so by following the steps mention
 
 ## Authentication
 
-You will need an Oxylabs API username and password which you can get by signing up at https://oxylabs.io./?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-go&groupid=877 You can check things out with a free trial at https://oxylabs.io/products/scraper-api/serp.?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-go&groupid=877
+You will need an Oxylabs API username and password which you can get by signing up at https://oxylabs.io./?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-go&groupid=877 You can check things out at https://oxylabs.io/products/scraper-api/serp.?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-go&groupid=877
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 ## Installation
 
